@@ -70,7 +70,7 @@ Si scrive come una rivista seria parlerebbe a due adulti intelligenti. Mai da "e
 Dieci titoli nuovi aggiunti dalla redazione il 2026-11-27 a coda esaurita:
 
 - [x] 2026-11-28 — Natale in due quando i figli sono grandi: tradizioni nuove per una casa più silenziosa — `natale-in-due` (Vita a due)
-- [ ] Dire "ti amo" dopo vent'anni: perché costa e perché serve ancora — `dire-ti-amo` (Parlarne)
+- [x] 2026-11-29 — Dire "ti amo" dopo vent'anni: perché costa e perché serve ancora — `dire-ti-amo` (Parlarne)
 - [ ] Bologna in due d'inverno: portici, osterie e una città a misura di passeggiata — `bologna-in-due` (Fughe a due)
 - [ ] Dolore durante il rapporto dopo i 45: capirlo, parlarne, farsi aiutare — `dolore-durante-il-rapporto` (Il corpo)
 - [ ] Giochi per la coppia dopo i 50: come sceglierne uno insieme, senza imbarazzo — `giochi-per-la-coppia-dopo-i-50` (Giochi di coppia, con riquadro affiliati)
@@ -114,7 +114,20 @@ Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso s
 - [x] 2026-11-26 — Il quaderno dei piccoli grazie quotidiani — `quaderno-dei-grazie`
 - [x] 2026-11-27 — Ballare in cucina: cinque canzoni che ci riportano indietro — `ballare-in-cucina`
 - [x] 2026-11-28 — Imparare insieme una cosa nuova da zero — `imparare-insieme`
-- [ ] La domenica mattina lenta: un rituale semplice — `domenica-mattina-lenta`
+- [x] 2026-11-29 — La domenica mattina lenta: un rituale semplice — `domenica-mattina-lenta`
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
+
+- [ ] Una lettera da aprire tra un anno: scriversela a vicenda e nasconderla — `lettera-tra-un-anno`
+- [ ] Il giro del quartiere come turisti: fotografare la propria via — `turisti-nel-quartiere`
+- [ ] Cinque minuti di massaggio alle mani prima di dormire — `massaggio-alle-mani`
+- [ ] La playlist dell'anno in cui vi siete conosciuti, ascoltata tutta — `playlist-del-primo-anno`
+- [ ] Andare a letto alla stessa ora per una settimana — `a-letto-alla-stessa-ora`
+- [ ] Il mercato del sabato in due, con un solo ingrediente da scegliere a testa — `mercato-del-sabato`
+- [ ] Una sera al buio: cena e conversazione a lume di candela, senza luce elettrica — `sera-a-lume-di-candela`
+- [ ] Scrivere insieme la lista delle cose fatte, non quelle da fare — `lista-delle-cose-fatte`
+- [ ] Rifare il primo appuntamento, nello stesso posto o in uno che gli assomiglia — `rifare-il-primo-appuntamento`
+- [ ] Tre domande a letto, luce spenta, prima di dormire — `tre-domande-al-buio`
 
 ### Coda Parole (dal 2026-11-19, un testo al giorno; dieci titoli nuovi aggiunti dalla redazione il 2026-11-25 a coda esaurita)
 
@@ -127,7 +140,7 @@ Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso s
 - [x] 2026-11-26 — Classico: Sonetto 18, William Shakespeare ("Shall I compare thee", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-18-shakespeare`
 - [x] 2026-11-27 — Originale: testo nuovo sulle mani dell'altro (quello che le mani sanno fare dopo vent'anni) — uscito "Le mani", `parole/le-mani`
 - [x] 2026-11-28 — Classico: Carme 5, Catullo ("Vivamus, mea Lesbia", I sec. a.C., pubblico dominio, traduzione nostra) — `parole/catullo-carme-5`
-- [ ] Originale: testo nuovo sul litigio che passa (la sera dopo, la cucina, la prima parola) — `parole/dopo-il-litigio`
+- [x] 2026-11-29 — Originale: testo nuovo sul litigio che passa (la sera dopo, la cucina, la prima parola) — uscito "Dopo il litigio", `parole/dopo-il-litigio`
 - [ ] Classico: Sonetto 43, Elizabeth Barrett Browning ("How do I love thee?", 1850, pubblico dominio, traduzione nostra) — `parole/sonetto-43-barrett-browning`
 - [ ] Originale: testo nuovo sui capelli che cambiano colore (invecchiare sotto gli occhi dell'altro) — `parole/capelli-bianchi`
 - [ ] Classico: Frammento 31, Saffo ("Mi sembra pari agli dèi", VII–VI sec. a.C., pubblico dominio, traduzione nostra) — `parole/saffo-frammento-31`

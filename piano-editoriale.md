@@ -72,7 +72,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-27 a coda esaurita:
 - [x] 2026-11-28 — Natale in due quando i figli sono grandi: tradizioni nuove per una casa più silenziosa — `natale-in-due` (Vita a due)
 - [x] 2026-11-29 — Dire "ti amo" dopo vent'anni: perché costa e perché serve ancora — `dire-ti-amo` (Parlarne)
 - [x] 2026-11-30 — Bologna in due d'inverno: portici, osterie e una città a misura di passeggiata — `bologna-in-due` (Fughe a due)
-- [ ] Dolore durante il rapporto dopo i 45: capirlo, parlarne, farsi aiutare — `dolore-durante-il-rapporto` (Il corpo)
+- [x] 2026-12-01 — Dolore durante il rapporto dopo i 45: capirlo, parlarne, farsi aiutare — `dolore-durante-il-rapporto` (Il corpo)
 - [ ] Giochi per la coppia dopo i 50: come sceglierne uno insieme, senza imbarazzo — `giochi-per-la-coppia-dopo-i-50` (Giochi di coppia, con riquadro affiliati)
 - [ ] Tornare a flirtare con la persona con cui si vive — `flirtare-col-partner` (Desiderio)
 - [ ] Il nido vuoto: quando i figli escono di casa e si torna in due — `nido-vuoto` (Vita a due)
@@ -119,7 +119,7 @@ Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso s
 Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 
 - [x] 2026-11-30 — Una lettera da aprire tra un anno: scriversela a vicenda e nasconderla — `lettera-tra-un-anno`
-- [ ] Il giro del quartiere come turisti: fotografare la propria via — `turisti-nel-quartiere`
+- [x] 2026-12-01 — Il giro del quartiere come turisti: fotografare la propria via — `turisti-nel-quartiere`
 - [ ] Cinque minuti di massaggio alle mani prima di dormire — `massaggio-alle-mani`
 - [ ] La playlist dell'anno in cui vi siete conosciuti, ascoltata tutta — `playlist-del-primo-anno`
 - [ ] Andare a letto alla stessa ora per una settimana — `a-letto-alla-stessa-ora`
@@ -142,7 +142,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 - [x] 2026-11-28 — Classico: Carme 5, Catullo ("Vivamus, mea Lesbia", I sec. a.C., pubblico dominio, traduzione nostra) — `parole/catullo-carme-5`
 - [x] 2026-11-29 — Originale: testo nuovo sul litigio che passa (la sera dopo, la cucina, la prima parola) — uscito "Dopo il litigio", `parole/dopo-il-litigio`
 - [x] 2026-11-30 — Classico: Sonetto 43, Elizabeth Barrett Browning ("How do I love thee?", 1850, pubblico dominio, traduzione nostra) — `parole/sonetto-43-barrett-browning`
-- [ ] Originale: testo nuovo sui capelli che cambiano colore (invecchiare sotto gli occhi dell'altro) — `parole/capelli-bianchi`
+- [x] 2026-12-01 — Originale: testo nuovo sui capelli che cambiano colore (invecchiare sotto gli occhi dell'altro) — uscito "Capelli bianchi", `parole/capelli-bianchi`
 - [ ] Classico: Frammento 31, Saffo ("Mi sembra pari agli dèi", VII–VI sec. a.C., pubblico dominio, traduzione nostra) — `parole/saffo-frammento-31`
 - [ ] Originale: testo nuovo sul tornare a casa la sera (la chiave, la luce accesa, l'odore della cena) — `parole/tornare-a-casa`
 - [ ] Classico: "Tanto gentile e tanto onesta pare", Dante Alighieri (Vita Nuova, 1294 ca., pubblico dominio, commento nostro) — `parole/tanto-gentile-dante`

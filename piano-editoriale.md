@@ -77,7 +77,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-27 a coda esaurita:
 - [x] 2026-12-03 — Tornare a flirtare con la persona con cui si vive — `flirtare-col-partner` (Desiderio)
 - [x] 2026-12-04 — Il nido vuoto: quando i figli escono di casa e si torna in due — `nido-vuoto` (Vita a due)
 - [x] 2026-12-05 — Cinque Terre fuori stagione: sentieri, treno e mare d'inverno in due — `cinque-terre-in-due` (Fughe a due)
-- [ ] La prima notte in albergo dopo anni: come viverla senza aspettative — `notte-in-albergo-senza-aspettative` (Desiderio)
+- [x] 2026-12-06 — La prima notte in albergo dopo anni: come viverla senza aspettative — `notte-in-albergo-senza-aspettative` (Desiderio)
 - [ ] Dopo un tradimento: ricostruire la fiducia, se si decide di restare — `dopo-un-tradimento` (Parlarne)
 
 Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso spirito e li aggiunge qui prima di scriverli.
@@ -124,7 +124,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 - [x] 2026-12-03 — La playlist dell'anno in cui vi siete conosciuti, ascoltata tutta — `playlist-del-primo-anno`
 - [x] 2026-12-04 — Andare a letto alla stessa ora per una settimana — `a-letto-alla-stessa-ora`
 - [x] 2026-12-05 — Il mercato del sabato in due, con un solo ingrediente da scegliere a testa — `mercato-del-sabato`
-- [ ] Una sera al buio: cena e conversazione a lume di candela, senza luce elettrica — `sera-a-lume-di-candela`
+- [x] 2026-12-06 — Una sera al buio: cena e conversazione a lume di candela, senza luce elettrica — `sera-a-lume-di-candela`
 - [ ] Scrivere insieme la lista delle cose fatte, non quelle da fare — `lista-delle-cose-fatte`
 - [ ] Rifare il primo appuntamento, nello stesso posto o in uno che gli assomiglia — `rifare-il-primo-appuntamento`
 - [ ] Tre domande a letto, luce spenta, prima di dormire — `tre-domande-al-buio`
@@ -150,7 +150,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si continua ad alternare classico e originale):
 
-- [ ] Classico: Carme 109, Catullo ("Iucundum, mea vita, mihi proponis amorem", I sec. a.C., pubblico dominio, traduzione nostra) — `parole/catullo-carme-109`
+- [x] 2026-12-06 — Classico: Carme 109, Catullo ("Iucundum, mea vita, mihi proponis amorem", I sec. a.C., pubblico dominio, traduzione nostra) — `parole/catullo-carme-109`
 - [ ] Originale: testo nuovo sulla tavola apparecchiata per due (il posto di ciascuno, le sedie che non si cambiano) — `parole/la-tavola-per-due`
 - [ ] Classico: Sonetto 130, William Shakespeare ("My mistress' eyes are nothing like the sun", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-130-shakespeare`
 - [ ] Originale: testo nuovo sul camminare a passo diverso (chi rallenta, chi aspetta, senza dirlo) — `parole/a-passo-diverso`

@@ -78,7 +78,20 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-27 a coda esaurita:
 - [x] 2026-12-04 — Il nido vuoto: quando i figli escono di casa e si torna in due — `nido-vuoto` (Vita a due)
 - [x] 2026-12-05 — Cinque Terre fuori stagione: sentieri, treno e mare d'inverno in due — `cinque-terre-in-due` (Fughe a due)
 - [x] 2026-12-06 — La prima notte in albergo dopo anni: come viverla senza aspettative — `notte-in-albergo-senza-aspettative` (Desiderio)
-- [ ] Dopo un tradimento: ricostruire la fiducia, se si decide di restare — `dopo-un-tradimento` (Parlarne)
+- [x] 2026-12-07 — Dopo un tradimento: ricostruire la fiducia, se si decide di restare — `dopo-un-tradimento` (Parlarne)
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
+
+- [ ] Capodanno in due: come passarlo senza feste obbligate e senza bilanci — `capodanno-in-due` (Vita a due)
+- [ ] Sentirsi soli in coppia: la solitudine a due e come uscirne — `soli-in-coppia` (Parlarne)
+- [ ] Roma d'inverno in due: passeggiate, musei vuoti e trattorie senza fila — `roma-in-due` (Fughe a due)
+- [ ] Programmare l'intimità senza spegnerla: l'appuntamento a letto che funziona — `programmare-l-intimita` (Desiderio)
+- [ ] Russare, insonnia, orari diversi: dormire in due senza farsi la guerra — `dormire-in-due` (Il corpo)
+- [ ] Candele, luci e profumi in camera: l'atmosfera senza che sembri un set — `atmosfera-in-camera` (Giochi di coppia, con riquadro affiliati)
+- [ ] Trieste in due: bora, caffè storici e il mare in città — `trieste-in-due` (Fughe a due)
+- [ ] Un hobby da soli fa bene alla coppia: il tempo separato che fa tornare il desiderio — `tempo-per-se` (Vita a due)
+- [ ] L'intimità dopo una malattia: tornare a toccarsi con un corpo che è cambiato — `intimita-dopo-una-malattia` (Il corpo)
+- [ ] La valigia per due: cosa portare in un weekend a due (e cosa lasciare a casa) — `valigia-per-due` (Giochi di coppia, con riquadro affiliati)
 
 Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso spirito e li aggiunge qui prima di scriverli.
 
@@ -125,7 +138,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 - [x] 2026-12-04 — Andare a letto alla stessa ora per una settimana — `a-letto-alla-stessa-ora`
 - [x] 2026-12-05 — Il mercato del sabato in due, con un solo ingrediente da scegliere a testa — `mercato-del-sabato`
 - [x] 2026-12-06 — Una sera al buio: cena e conversazione a lume di candela, senza luce elettrica — `sera-a-lume-di-candela`
-- [ ] Scrivere insieme la lista delle cose fatte, non quelle da fare — `lista-delle-cose-fatte`
+- [x] 2026-12-07 — Scrivere insieme la lista delle cose fatte, non quelle da fare — `lista-delle-cose-fatte`
 - [ ] Rifare il primo appuntamento, nello stesso posto o in uno che gli assomiglia — `rifare-il-primo-appuntamento`
 - [ ] Tre domande a letto, luce spenta, prima di dormire — `tre-domande-al-buio`
 
@@ -151,7 +164,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si continua ad alternare classico e originale):
 
 - [x] 2026-12-06 — Classico: Carme 109, Catullo ("Iucundum, mea vita, mihi proponis amorem", I sec. a.C., pubblico dominio, traduzione nostra) — `parole/catullo-carme-109`
-- [ ] Originale: testo nuovo sulla tavola apparecchiata per due (il posto di ciascuno, le sedie che non si cambiano) — `parole/la-tavola-per-due`
+- [x] 2026-12-07 — Originale: testo nuovo sulla tavola apparecchiata per due (il posto di ciascuno, le sedie che non si cambiano) — uscito "La tavola per due", `parole/la-tavola-per-due`
 - [ ] Classico: Sonetto 130, William Shakespeare ("My mistress' eyes are nothing like the sun", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-130-shakespeare`
 - [ ] Originale: testo nuovo sul camminare a passo diverso (chi rallenta, chi aspetta, senza dirlo) — `parole/a-passo-diverso`
 - [ ] Classico: "Erano i capei d'oro a l'aura sparsi", Francesco Petrarca (Canzoniere, sonetto 90, pubblico dominio, commento nostro) — `parole/petrarca-sonetto-90`

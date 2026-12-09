@@ -83,7 +83,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-27 a coda esaurita:
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 
 - [x] 2026-12-08 — Capodanno in due: come passarlo senza feste obbligate e senza bilanci — `capodanno-in-due` (Vita a due)
-- [ ] Sentirsi soli in coppia: la solitudine a due e come uscirne — `soli-in-coppia` (Parlarne)
+- [x] 2026-12-09 — Sentirsi soli in coppia: la solitudine a due e come uscirne — `soli-in-coppia` (Parlarne)
 - [ ] Roma d'inverno in due: passeggiate, musei vuoti e trattorie senza fila — `roma-in-due` (Fughe a due)
 - [ ] Programmare l'intimità senza spegnerla: l'appuntamento a letto che funziona — `programmare-l-intimita` (Desiderio)
 - [ ] Russare, insonnia, orari diversi: dormire in due senza farsi la guerra — `dormire-in-due` (Il corpo)
@@ -140,7 +140,20 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 - [x] 2026-12-06 — Una sera al buio: cena e conversazione a lume di candela, senza luce elettrica — `sera-a-lume-di-candela`
 - [x] 2026-12-07 — Scrivere insieme la lista delle cose fatte, non quelle da fare — `lista-delle-cose-fatte`
 - [x] 2026-12-08 — Rifare il primo appuntamento, nello stesso posto o in uno che gli assomiglia — `rifare-il-primo-appuntamento`
-- [ ] Tre domande a letto, luce spenta, prima di dormire — `tre-domande-al-buio`
+- [x] 2026-12-09 — Tre domande a letto, luce spenta, prima di dormire — `tre-domande-al-buio`
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
+
+- [ ] Il caffè portato a letto, a turno, per una settimana — `caffe-a-letto`
+- [ ] Una cartolina all'altro, spedita per posta dalla stessa città — `cartolina-dalla-stessa-citta`
+- [ ] Il barattolo delle cose belle: un biglietto a settimana, da leggere il 31 dicembre — `barattolo-delle-cose-belle`
+- [ ] Guardare insieme le foto del telefono dell'altro, dall'ultima alla prima — `le-foto-del-telefono`
+- [ ] Un pomeriggio senza orologio: la domenica senza sapere che ore sono — `pomeriggio-senza-orologio`
+- [ ] Il piatto dell'infanzia dell'altro, cucinato senza chiedergli la ricetta — `il-piatto-dell-infanzia`
+- [ ] Cambiare lato del letto per una settimana — `cambiare-lato-del-letto`
+- [ ] Un'ora in libreria separati, un libro scelto per l'altro — `un-libro-per-l-altro`
+- [ ] Spegnere la televisione una sera e leggere a voce alta, dieci pagine a testa — `leggere-a-voce-alta`
+- [ ] Scrivere le cinque cose che vi fanno ridere dell'altro, e leggerle insieme — `le-cose-che-ci-fanno-ridere`
 
 ### Coda Parole (dal 2026-11-19, un testo al giorno; dieci titoli nuovi aggiunti dalla redazione il 2026-11-25 a coda esaurita)
 
@@ -166,7 +179,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si co
 - [x] 2026-12-06 — Classico: Carme 109, Catullo ("Iucundum, mea vita, mihi proponis amorem", I sec. a.C., pubblico dominio, traduzione nostra) — `parole/catullo-carme-109`
 - [x] 2026-12-07 — Originale: testo nuovo sulla tavola apparecchiata per due (il posto di ciascuno, le sedie che non si cambiano) — uscito "La tavola per due", `parole/la-tavola-per-due`
 - [x] 2026-12-08 — Classico: Sonetto 130, William Shakespeare ("My mistress' eyes are nothing like the sun", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-130-shakespeare`
-- [ ] Originale: testo nuovo sul camminare a passo diverso (chi rallenta, chi aspetta, senza dirlo) — `parole/a-passo-diverso`
+- [x] 2026-12-09 — Originale: testo nuovo sul camminare a passo diverso (chi rallenta, chi aspetta, senza dirlo) — uscito "A passo diverso", `parole/a-passo-diverso`
 - [ ] Classico: "Erano i capei d'oro a l'aura sparsi", Francesco Petrarca (Canzoniere, sonetto 90, pubblico dominio, commento nostro) — `parole/petrarca-sonetto-90`
 - [ ] Originale: testo nuovo sul maglione dell'altro (indossare le cose dell'altro, l'odore, la misura sbagliata) — `parole/il-tuo-maglione`
 - [ ] Classico: "The Good-Morrow", John Donne (1633, pubblico dominio, traduzione nostra) — `parole/the-good-morrow-donne`

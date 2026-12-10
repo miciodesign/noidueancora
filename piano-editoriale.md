@@ -84,7 +84,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 
 - [x] 2026-12-08 — Capodanno in due: come passarlo senza feste obbligate e senza bilanci — `capodanno-in-due` (Vita a due)
 - [x] 2026-12-09 — Sentirsi soli in coppia: la solitudine a due e come uscirne — `soli-in-coppia` (Parlarne)
-- [ ] Roma d'inverno in due: passeggiate, musei vuoti e trattorie senza fila — `roma-in-due` (Fughe a due)
+- [x] 2026-12-10 — Roma d'inverno in due: passeggiate, musei vuoti e trattorie senza fila — `roma-in-due` (Fughe a due)
 - [ ] Programmare l'intimità senza spegnerla: l'appuntamento a letto che funziona — `programmare-l-intimita` (Desiderio)
 - [ ] Russare, insonnia, orari diversi: dormire in due senza farsi la guerra — `dormire-in-due` (Il corpo)
 - [ ] Candele, luci e profumi in camera: l'atmosfera senza che sembri un set — `atmosfera-in-camera` (Giochi di coppia, con riquadro affiliati)
@@ -144,7 +144,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-11-29 a coda esaurita:
 
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 
-- [ ] Il caffè portato a letto, a turno, per una settimana — `caffe-a-letto`
+- [x] 2026-12-10 — Il caffè portato a letto, a turno, per una settimana — `caffe-a-letto`
 - [ ] Una cartolina all'altro, spedita per posta dalla stessa città — `cartolina-dalla-stessa-citta`
 - [ ] Il barattolo delle cose belle: un biglietto a settimana, da leggere il 31 dicembre — `barattolo-delle-cose-belle`
 - [ ] Guardare insieme le foto del telefono dell'altro, dall'ultima alla prima — `le-foto-del-telefono`
@@ -180,7 +180,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si co
 - [x] 2026-12-07 — Originale: testo nuovo sulla tavola apparecchiata per due (il posto di ciascuno, le sedie che non si cambiano) — uscito "La tavola per due", `parole/la-tavola-per-due`
 - [x] 2026-12-08 — Classico: Sonetto 130, William Shakespeare ("My mistress' eyes are nothing like the sun", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-130-shakespeare`
 - [x] 2026-12-09 — Originale: testo nuovo sul camminare a passo diverso (chi rallenta, chi aspetta, senza dirlo) — uscito "A passo diverso", `parole/a-passo-diverso`
-- [ ] Classico: "Erano i capei d'oro a l'aura sparsi", Francesco Petrarca (Canzoniere, sonetto 90, pubblico dominio, commento nostro) — `parole/petrarca-sonetto-90`
+- [x] 2026-12-10 — Classico: "Erano i capei d'oro a l'aura sparsi", Francesco Petrarca (Canzoniere, sonetto 90, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-90`
 - [ ] Originale: testo nuovo sul maglione dell'altro (indossare le cose dell'altro, l'odore, la misura sbagliata) — `parole/il-tuo-maglione`
 - [ ] Classico: "The Good-Morrow", John Donne (1633, pubblico dominio, traduzione nostra) — `parole/the-good-morrow-donne`
 - [ ] Originale: testo nuovo sul viaggio in macchina (uno guida, l'altro dorme, la radio bassa) — `parole/in-macchina`

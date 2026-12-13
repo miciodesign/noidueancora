@@ -87,7 +87,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 - [x] 2026-12-10 — Roma d'inverno in due: passeggiate, musei vuoti e trattorie senza fila — `roma-in-due` (Fughe a due)
 - [x] 2026-12-11 — Programmare l'intimità senza spegnerla: l'appuntamento a letto che funziona — `programmare-l-intimita` (Desiderio)
 - [x] 2026-12-12 — Russare, insonnia, orari diversi: dormire in due senza farsi la guerra — `dormire-in-due` (Il corpo)
-- [ ] Candele, luci e profumi in camera: l'atmosfera senza che sembri un set — `atmosfera-in-camera` (Giochi di coppia, con riquadro affiliati)
+- [x] 2026-12-13 — Candele, luci e profumi in camera: l'atmosfera senza che sembri un set — `atmosfera-in-camera` (Giochi di coppia, con riquadro affiliati)
 - [ ] Trieste in due: bora, caffè storici e il mare in città — `trieste-in-due` (Fughe a due)
 - [ ] Un hobby da soli fa bene alla coppia: il tempo separato che fa tornare il desiderio — `tempo-per-se` (Vita a due)
 - [ ] L'intimità dopo una malattia: tornare a toccarsi con un corpo che è cambiato — `intimita-dopo-una-malattia` (Il corpo)
@@ -147,7 +147,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 - [x] 2026-12-10 — Il caffè portato a letto, a turno, per una settimana — `caffe-a-letto`
 - [x] 2026-12-11 — Una cartolina all'altro, spedita per posta dalla stessa città — `cartolina-dalla-stessa-citta`
 - [x] 2026-12-12 — Il barattolo delle cose belle: un biglietto a settimana, da leggere il 31 dicembre — `barattolo-delle-cose-belle`
-- [ ] Guardare insieme le foto del telefono dell'altro, dall'ultima alla prima — `le-foto-del-telefono`
+- [x] 2026-12-13 — Guardare insieme le foto del telefono dell'altro, dall'ultima alla prima — `le-foto-del-telefono`
 - [ ] Un pomeriggio senza orologio: la domenica senza sapere che ore sono — `pomeriggio-senza-orologio`
 - [ ] Il piatto dell'infanzia dell'altro, cucinato senza chiedergli la ricetta — `il-piatto-dell-infanzia`
 - [ ] Cambiare lato del letto per una settimana — `cambiare-lato-del-letto`
@@ -183,6 +183,6 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si co
 - [x] 2026-12-10 — Classico: "Erano i capei d'oro a l'aura sparsi", Francesco Petrarca (Canzoniere, sonetto 90, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-90`
 - [x] 2026-12-11 — Originale: testo nuovo sul maglione dell'altro (indossare le cose dell'altro, l'odore, la misura sbagliata) — uscito "Il tuo maglione", `parole/il-tuo-maglione`
 - [x] 2026-12-12 — Classico: "The Good-Morrow", John Donne (1633, pubblico dominio, traduzione nostra) — `parole/the-good-morrow-donne`
-- [ ] Originale: testo nuovo sul viaggio in macchina (uno guida, l'altro dorme, la radio bassa) — `parole/in-macchina`
+- [x] 2026-12-13 — Originale: testo nuovo sul viaggio in macchina (uno guida, l'altro dorme, la radio bassa) — uscito "In macchina", `parole/in-macchina`
 - [ ] Classico: "To My Dear and Loving Husband", Anne Bradstreet (1678, pubblico dominio, traduzione nostra) — `parole/bradstreet-to-my-dear-and-loving-husband`
 - [ ] Originale: testo nuovo sulla fotografia del matrimonio guardata oggi (i due che eravamo, i due che siamo) — `parole/la-foto-del-matrimonio`

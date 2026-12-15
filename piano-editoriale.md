@@ -89,7 +89,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 - [x] 2026-12-12 — Russare, insonnia, orari diversi: dormire in due senza farsi la guerra — `dormire-in-due` (Il corpo)
 - [x] 2026-12-13 — Candele, luci e profumi in camera: l'atmosfera senza che sembri un set — `atmosfera-in-camera` (Giochi di coppia, con riquadro affiliati)
 - [x] 2026-12-14 — Trieste in due: bora, caffè storici e il mare in città — `trieste-in-due` (Fughe a due)
-- [ ] Un hobby da soli fa bene alla coppia: il tempo separato che fa tornare il desiderio — `tempo-per-se` (Vita a due)
+- [x] 2026-12-15 — Un hobby da soli fa bene alla coppia: il tempo separato che fa tornare il desiderio — `tempo-per-se` (Vita a due)
 - [ ] L'intimità dopo una malattia: tornare a toccarsi con un corpo che è cambiato — `intimita-dopo-una-malattia` (Il corpo)
 - [ ] La valigia per due: cosa portare in un weekend a due (e cosa lasciare a casa) — `valigia-per-due` (Giochi di coppia, con riquadro affiliati)
 
@@ -149,7 +149,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 - [x] 2026-12-12 — Il barattolo delle cose belle: un biglietto a settimana, da leggere il 31 dicembre — `barattolo-delle-cose-belle`
 - [x] 2026-12-13 — Guardare insieme le foto del telefono dell'altro, dall'ultima alla prima — `le-foto-del-telefono`
 - [x] 2026-12-14 — Un pomeriggio senza orologio: la domenica senza sapere che ore sono — `pomeriggio-senza-orologio`
-- [ ] Il piatto dell'infanzia dell'altro, cucinato senza chiedergli la ricetta — `il-piatto-dell-infanzia`
+- [x] 2026-12-15 — Il piatto dell'infanzia dell'altro, cucinato senza chiedergli la ricetta — `il-piatto-dell-infanzia`
 - [ ] Cambiare lato del letto per una settimana — `cambiare-lato-del-letto`
 - [ ] Un'ora in libreria separati, un libro scelto per l'altro — `un-libro-per-l-altro`
 - [ ] Spegnere la televisione una sera e leggere a voce alta, dieci pagine a testa — `leggere-a-voce-alta`
@@ -185,4 +185,17 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si co
 - [x] 2026-12-12 — Classico: "The Good-Morrow", John Donne (1633, pubblico dominio, traduzione nostra) — `parole/the-good-morrow-donne`
 - [x] 2026-12-13 — Originale: testo nuovo sul viaggio in macchina (uno guida, l'altro dorme, la radio bassa) — uscito "In macchina", `parole/in-macchina`
 - [x] 2026-12-14 — Classico: "To My Dear and Loving Husband", Anne Bradstreet (1678, pubblico dominio, traduzione nostra) — `parole/bradstreet-to-my-dear-and-loving-husband`
-- [ ] Originale: testo nuovo sulla fotografia del matrimonio guardata oggi (i due che eravamo, i due che siamo) — `parole/la-foto-del-matrimonio`
+- [x] 2026-12-15 — Originale: testo nuovo sulla fotografia del matrimonio guardata oggi (i due che eravamo, i due che siamo) — uscito "La foto del matrimonio", `parole/la-foto-del-matrimonio`
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si continua ad alternare classico e originale):
+
+- [ ] Classico: "Bright Star", John Keats ("Bright star, would I were stedfast as thou art", 1819, pubblico dominio, traduzione nostra) — `parole/bright-star-keats`
+- [ ] Originale: testo nuovo sulla spesa fatta in due (il carrello, le cose che uno prende per l'altro senza chiedere) — `parole/la-spesa`
+- [ ] Classico: "Solo et pensoso i più deserti campi", Francesco Petrarca (Canzoniere, sonetto 35, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-35`
+- [ ] Originale: testo nuovo sul termosifone acceso in anticipo (le cose che si fanno per l'altro prima che le chieda) — `parole/il-termosifone`
+- [ ] Classico: "She Walks in Beauty", George Gordon Byron (1814, pubblico dominio, traduzione nostra) — `parole/she-walks-in-beauty-byron`
+- [ ] Originale: testo nuovo sul nome dell'altro detto da una stanza all'altra (chiamarsi per casa, senza motivo) — `parole/il-tuo-nome`
+- [ ] Classico: Sonetto 29, William Shakespeare ("When, in disgrace with fortune and men's eyes", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-29-shakespeare`
+- [ ] Originale: testo nuovo sull'ombrello condiviso (una spalla bagnata a testa, il passo che si accorda) — `parole/sotto-un-ombrello`
+- [ ] Classico: "Amor, ch'a nullo amato amar perdona", Dante Alighieri (Inferno V, vv. 100–108, 1314 ca., pubblico dominio, commento nostro) — `parole/dante-inferno-v`
+- [ ] Originale: testo nuovo sulla sala d'attesa (aspettare insieme un referto, le mani, le riviste vecchie) — `parole/sala-d-attesa`

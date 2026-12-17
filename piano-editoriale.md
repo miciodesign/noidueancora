@@ -91,7 +91,20 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 - [x] 2026-12-14 — Trieste in due: bora, caffè storici e il mare in città — `trieste-in-due` (Fughe a due)
 - [x] 2026-12-15 — Un hobby da soli fa bene alla coppia: il tempo separato che fa tornare il desiderio — `tempo-per-se` (Vita a due)
 - [x] 2026-12-16 — L'intimità dopo una malattia: tornare a toccarsi con un corpo che è cambiato — `intimita-dopo-una-malattia` (Il corpo)
-- [ ] La valigia per due: cosa portare in un weekend a due (e cosa lasciare a casa) — `valigia-per-due` (Giochi di coppia, con riquadro affiliati)
+- [x] 2026-12-17 — La valigia per due: cosa portare in un weekend a due (e cosa lasciare a casa) — `valigia-per-due` (Giochi di coppia, con riquadro affiliati)
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
+
+- [ ] Le feste con la famiglia allargata: restare una coppia tra pranzi, suoceri e parenti — `feste-in-famiglia` (Vita a due)
+- [ ] Il peso e il desiderio: quando i chili in più cambiano come ci si sente a letto — `peso-e-desiderio` (Il corpo)
+- [ ] Napoli in due d'inverno: lungomare, caffè al banco e il centro a piedi — `napoli-in-due` (Fughe a due)
+- [ ] Il contatto senza scopo: perché le carezze che non chiedono niente tengono viva la coppia — `contatto-senza-scopo` (Desiderio)
+- [ ] Cosa indossare a letto dopo vent'anni: pigiami, pelle e quello che spegne il desiderio senza che ce ne accorgiamo — `cosa-indossare-a-letto` (Giochi di coppia, con riquadro affiliati)
+- [ ] Parlare di soldi in coppia dopo vent'anni, senza che finisca in lite — `parlare-di-soldi` (Parlarne)
+- [ ] Un weekend in montagna in due senza sciare: baite, ciaspole e silenzio — `montagna-in-due-senza-sciare` (Fughe a due)
+- [ ] Il piacere di lei dopo i 45: cosa cambia e come parlarne in due — `piacere-femminile-dopo-i-45` (Il corpo)
+- [ ] Quando l'altro si lascia andare: come dirlo senza ferire — `quando-l-altro-si-lascia-andare` (Parlarne)
+- [ ] Le domeniche d'inverno in due: come non farle diventare un pomeriggio di divano e telefono — `domenica-d-inverno-in-due` (Vita a due)
 
 Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso spirito e li aggiunge qui prima di scriverli.
 
@@ -151,7 +164,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 - [x] 2026-12-14 — Un pomeriggio senza orologio: la domenica senza sapere che ore sono — `pomeriggio-senza-orologio`
 - [x] 2026-12-15 — Il piatto dell'infanzia dell'altro, cucinato senza chiedergli la ricetta — `il-piatto-dell-infanzia`
 - [x] 2026-12-16 — Cambiare lato del letto per una settimana — `cambiare-lato-del-letto`
-- [ ] Un'ora in libreria separati, un libro scelto per l'altro — `un-libro-per-l-altro`
+- [x] 2026-12-17 — Un'ora in libreria separati, un libro scelto per l'altro — `un-libro-per-l-altro`
 - [ ] Spegnere la televisione una sera e leggere a voce alta, dieci pagine a testa — `leggere-a-voce-alta`
 - [ ] Scrivere le cinque cose che vi fanno ridere dell'altro, e leggerle insieme — `le-cose-che-ci-fanno-ridere`
 
@@ -190,7 +203,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-05 a coda esaurita (si co
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si continua ad alternare classico e originale):
 
 - [x] 2026-12-16 — Classico: "Bright Star", John Keats ("Bright star, would I were stedfast as thou art", 1819, pubblico dominio, traduzione nostra) — `parole/bright-star-keats`
-- [ ] Originale: testo nuovo sulla spesa fatta in due (il carrello, le cose che uno prende per l'altro senza chiedere) — `parole/la-spesa`
+- [x] 2026-12-17 — Originale: testo nuovo sulla spesa fatta in due (il carrello, le cose che uno prende per l'altro senza chiedere) — uscito "La spesa", `parole/la-spesa`
 - [ ] Classico: "Solo et pensoso i più deserti campi", Francesco Petrarca (Canzoniere, sonetto 35, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-35`
 - [ ] Originale: testo nuovo sul termosifone acceso in anticipo (le cose che si fanno per l'altro prima che le chieda) — `parole/il-termosifone`
 - [ ] Classico: "She Walks in Beauty", George Gordon Byron (1814, pubblico dominio, traduzione nostra) — `parole/she-walks-in-beauty-byron`

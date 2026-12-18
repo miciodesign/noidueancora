@@ -95,7 +95,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 
-- [ ] Le feste con la famiglia allargata: restare una coppia tra pranzi, suoceri e parenti — `feste-in-famiglia` (Vita a due)
+- [x] 2026-12-18 — Le feste con la famiglia allargata: restare una coppia tra pranzi, suoceri e parenti — `feste-in-famiglia` (Vita a due)
 - [ ] Il peso e il desiderio: quando i chili in più cambiano come ci si sente a letto — `peso-e-desiderio` (Il corpo)
 - [ ] Napoli in due d'inverno: lungomare, caffè al banco e il centro a piedi — `napoli-in-due` (Fughe a due)
 - [ ] Il contatto senza scopo: perché le carezze che non chiedono niente tengono viva la coppia — `contatto-senza-scopo` (Desiderio)
@@ -165,7 +165,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 - [x] 2026-12-15 — Il piatto dell'infanzia dell'altro, cucinato senza chiedergli la ricetta — `il-piatto-dell-infanzia`
 - [x] 2026-12-16 — Cambiare lato del letto per una settimana — `cambiare-lato-del-letto`
 - [x] 2026-12-17 — Un'ora in libreria separati, un libro scelto per l'altro — `un-libro-per-l-altro`
-- [ ] Spegnere la televisione una sera e leggere a voce alta, dieci pagine a testa — `leggere-a-voce-alta`
+- [x] 2026-12-18 — Spegnere la televisione una sera e leggere a voce alta, dieci pagine a testa — `leggere-a-voce-alta`
 - [ ] Scrivere le cinque cose che vi fanno ridere dell'altro, e leggerle insieme — `le-cose-che-ci-fanno-ridere`
 
 ### Coda Parole (dal 2026-11-19, un testo al giorno; dieci titoli nuovi aggiunti dalla redazione il 2026-11-25 a coda esaurita)
@@ -204,7 +204,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si co
 
 - [x] 2026-12-16 — Classico: "Bright Star", John Keats ("Bright star, would I were stedfast as thou art", 1819, pubblico dominio, traduzione nostra) — `parole/bright-star-keats`
 - [x] 2026-12-17 — Originale: testo nuovo sulla spesa fatta in due (il carrello, le cose che uno prende per l'altro senza chiedere) — uscito "La spesa", `parole/la-spesa`
-- [ ] Classico: "Solo et pensoso i più deserti campi", Francesco Petrarca (Canzoniere, sonetto 35, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-35`
+- [x] 2026-12-18 — Classico: "Solo et pensoso i più deserti campi", Francesco Petrarca (Canzoniere, sonetto 35, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-35`
 - [ ] Originale: testo nuovo sul termosifone acceso in anticipo (le cose che si fanno per l'altro prima che le chieda) — `parole/il-termosifone`
 - [ ] Classico: "She Walks in Beauty", George Gordon Byron (1814, pubblico dominio, traduzione nostra) — `parole/she-walks-in-beauty-byron`
 - [ ] Originale: testo nuovo sul nome dell'altro detto da una stanza all'altra (chiamarsi per casa, senza motivo) — `parole/il-tuo-nome`

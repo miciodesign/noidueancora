@@ -96,7 +96,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-07 a coda esaurita:
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 
 - [x] 2026-12-18 — Le feste con la famiglia allargata: restare una coppia tra pranzi, suoceri e parenti — `feste-in-famiglia` (Vita a due)
-- [ ] Il peso e il desiderio: quando i chili in più cambiano come ci si sente a letto — `peso-e-desiderio` (Il corpo)
+- [x] 2026-12-19 — Il peso e il desiderio: quando i chili in più cambiano come ci si sente a letto — `peso-e-desiderio` (Il corpo)
 - [ ] Napoli in due d'inverno: lungomare, caffè al banco e il centro a piedi — `napoli-in-due` (Fughe a due)
 - [ ] Il contatto senza scopo: perché le carezze che non chiedono niente tengono viva la coppia — `contatto-senza-scopo` (Desiderio)
 - [ ] Cosa indossare a letto dopo vent'anni: pigiami, pelle e quello che spegne il desiderio senza che ce ne accorgiamo — `cosa-indossare-a-letto` (Giochi di coppia, con riquadro affiliati)
@@ -166,7 +166,20 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 - [x] 2026-12-16 — Cambiare lato del letto per una settimana — `cambiare-lato-del-letto`
 - [x] 2026-12-17 — Un'ora in libreria separati, un libro scelto per l'altro — `un-libro-per-l-altro`
 - [x] 2026-12-18 — Spegnere la televisione una sera e leggere a voce alta, dieci pagine a testa — `leggere-a-voce-alta`
-- [ ] Scrivere le cinque cose che vi fanno ridere dell'altro, e leggerle insieme — `le-cose-che-ci-fanno-ridere`
+- [x] 2026-12-19 — Scrivere le cinque cose che vi fanno ridere dell'altro, e leggerle insieme — `le-cose-che-ci-fanno-ridere`
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
+
+- [ ] La colazione fuori, in settimana, prima del lavoro: venti minuti al bar come due sconosciuti — `colazione-fuori-in-settimana`
+- [ ] Una sera di giochi da tavolo in due, con il mazzo di carte che avete già in casa — `carte-in-due`
+- [ ] Scrivere insieme il menù della settimana, un piatto a testa, e cucinarlo a turno — `menu-della-settimana-in-due`
+- [ ] Una passeggiata al buio dopo cena, d'inverno, con la torcia e senza telefono — `passeggiata-al-buio`
+- [ ] La mappa dei vostri posti: segnare su una cartina della città i luoghi di vent'anni insieme — `la-mappa-dei-nostri-posti`
+- [ ] Un'ora di silenzio insieme sul divano, ciascuno con il proprio libro, senza dire una parola — `un-ora-di-silenzio-insieme`
+- [ ] Il film del vostro primo anno, rivisto insieme, con i commenti di adesso — `il-film-del-primo-anno`
+- [ ] Preparare la borsa dell'altro per il giorno dopo, con una cosa in più che non si aspetta — `la-borsa-dell-altro`
+- [ ] Un bagno caldo a turno, mentre l'altro resta seduto accanto a parlare — `bagno-a-turno`
+- [ ] Il giro delle luci di Natale del quartiere a piedi, l'ultima sera prima di toglierle — `giro-delle-luci`
 
 ### Coda Parole (dal 2026-11-19, un testo al giorno; dieci titoli nuovi aggiunti dalla redazione il 2026-11-25 a coda esaurita)
 
@@ -205,7 +218,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si co
 - [x] 2026-12-16 — Classico: "Bright Star", John Keats ("Bright star, would I were stedfast as thou art", 1819, pubblico dominio, traduzione nostra) — `parole/bright-star-keats`
 - [x] 2026-12-17 — Originale: testo nuovo sulla spesa fatta in due (il carrello, le cose che uno prende per l'altro senza chiedere) — uscito "La spesa", `parole/la-spesa`
 - [x] 2026-12-18 — Classico: "Solo et pensoso i più deserti campi", Francesco Petrarca (Canzoniere, sonetto 35, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-35`
-- [ ] Originale: testo nuovo sul termosifone acceso in anticipo (le cose che si fanno per l'altro prima che le chieda) — `parole/il-termosifone`
+- [x] 2026-12-19 — Originale: testo nuovo sul termosifone acceso in anticipo (le cose che si fanno per l'altro prima che le chieda) — uscito "Il termosifone", `parole/il-termosifone`
 - [ ] Classico: "She Walks in Beauty", George Gordon Byron (1814, pubblico dominio, traduzione nostra) — `parole/she-walks-in-beauty-byron`
 - [ ] Originale: testo nuovo sul nome dell'altro detto da una stanza all'altra (chiamarsi per casa, senza motivo) — `parole/il-tuo-nome`
 - [ ] Classico: Sonetto 29, William Shakespeare ("When, in disgrace with fortune and men's eyes", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-29-shakespeare`

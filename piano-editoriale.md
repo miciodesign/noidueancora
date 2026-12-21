@@ -98,7 +98,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 - [x] 2026-12-18 — Le feste con la famiglia allargata: restare una coppia tra pranzi, suoceri e parenti — `feste-in-famiglia` (Vita a due)
 - [x] 2026-12-19 — Il peso e il desiderio: quando i chili in più cambiano come ci si sente a letto — `peso-e-desiderio` (Il corpo)
 - [x] 2026-12-20 — Napoli in due d'inverno: lungomare, caffè al banco e il centro a piedi — `napoli-in-due` (Fughe a due)
-- [ ] Il contatto senza scopo: perché le carezze che non chiedono niente tengono viva la coppia — `contatto-senza-scopo` (Desiderio)
+- [x] 2026-12-21 — Il contatto senza scopo: perché le carezze che non chiedono niente tengono viva la coppia — `contatto-senza-scopo` (Desiderio)
 - [ ] Cosa indossare a letto dopo vent'anni: pigiami, pelle e quello che spegne il desiderio senza che ce ne accorgiamo — `cosa-indossare-a-letto` (Giochi di coppia, con riquadro affiliati)
 - [ ] Parlare di soldi in coppia dopo vent'anni, senza che finisca in lite — `parlare-di-soldi` (Parlarne)
 - [ ] Un weekend in montagna in due senza sciare: baite, ciaspole e silenzio — `montagna-in-due-senza-sciare` (Fughe a due)
@@ -171,7 +171,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-09 a coda esaurita:
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
 
 - [x] 2026-12-20 — La colazione fuori, in settimana, prima del lavoro: venti minuti al bar come due sconosciuti — `colazione-fuori-in-settimana`
-- [ ] Una sera di giochi da tavolo in due, con il mazzo di carte che avete già in casa — `carte-in-due`
+- [x] 2026-12-21 — Una sera di giochi da tavolo in due, con il mazzo di carte che avete già in casa — `carte-in-due`
 - [ ] Scrivere insieme il menù della settimana, un piatto a testa, e cucinarlo a turno — `menu-della-settimana-in-due`
 - [ ] Una passeggiata al buio dopo cena, d'inverno, con la torcia e senza telefono — `passeggiata-al-buio`
 - [ ] La mappa dei vostri posti: segnare su una cartina della città i luoghi di vent'anni insieme — `la-mappa-dei-nostri-posti`
@@ -220,7 +220,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si co
 - [x] 2026-12-18 — Classico: "Solo et pensoso i più deserti campi", Francesco Petrarca (Canzoniere, sonetto 35, pubblico dominio, versione in prosa e commento nostri) — `parole/petrarca-sonetto-35`
 - [x] 2026-12-19 — Originale: testo nuovo sul termosifone acceso in anticipo (le cose che si fanno per l'altro prima che le chieda) — uscito "Il termosifone", `parole/il-termosifone`
 - [x] 2026-12-20 — Classico: "She Walks in Beauty", George Gordon Byron (1814, pubblico dominio, traduzione nostra) — `parole/she-walks-in-beauty-byron`
-- [ ] Originale: testo nuovo sul nome dell'altro detto da una stanza all'altra (chiamarsi per casa, senza motivo) — `parole/il-tuo-nome`
+- [x] 2026-12-21 — Originale: testo nuovo sul nome dell'altro detto da una stanza all'altra (chiamarsi per casa, senza motivo) — uscito "Il tuo nome", `parole/il-tuo-nome`
 - [ ] Classico: Sonetto 29, William Shakespeare ("When, in disgrace with fortune and men's eyes", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-29-shakespeare`
 - [ ] Originale: testo nuovo sull'ombrello condiviso (una spalla bagnata a testa, il passo che si accorda) — `parole/sotto-un-ombrello`
 - [ ] Classico: "Amor, ch'a nullo amato amar perdona", Dante Alighieri (Inferno V, vv. 100–108, 1314 ca., pubblico dominio, commento nostro) — `parole/dante-inferno-v`

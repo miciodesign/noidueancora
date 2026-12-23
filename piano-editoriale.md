@@ -100,7 +100,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 - [x] 2026-12-20 — Napoli in due d'inverno: lungomare, caffè al banco e il centro a piedi — `napoli-in-due` (Fughe a due)
 - [x] 2026-12-21 — Il contatto senza scopo: perché le carezze che non chiedono niente tengono viva la coppia — `contatto-senza-scopo` (Desiderio)
 - [x] 2026-12-22 — Cosa indossare a letto dopo vent'anni: pigiami, pelle e quello che spegne il desiderio senza che ce ne accorgiamo — `cosa-indossare-a-letto` (Giochi di coppia, con riquadro affiliati)
-- [ ] Parlare di soldi in coppia dopo vent'anni, senza che finisca in lite — `parlare-di-soldi` (Parlarne)
+- [x] 2026-12-23 — Parlare di soldi in coppia dopo vent'anni, senza che finisca in lite — `parlare-di-soldi` (Parlarne)
 - [ ] Un weekend in montagna in due senza sciare: baite, ciaspole e silenzio — `montagna-in-due-senza-sciare` (Fughe a due)
 - [ ] Il piacere di lei dopo i 45: cosa cambia e come parlarne in due — `piacere-femminile-dopo-i-45` (Il corpo)
 - [ ] Quando l'altro si lascia andare: come dirlo senza ferire — `quando-l-altro-si-lascia-andare` (Parlarne)
@@ -173,7 +173,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
 - [x] 2026-12-20 — La colazione fuori, in settimana, prima del lavoro: venti minuti al bar come due sconosciuti — `colazione-fuori-in-settimana`
 - [x] 2026-12-21 — Una sera di giochi da tavolo in due, con il mazzo di carte che avete già in casa — `carte-in-due`
 - [x] 2026-12-22 — Scrivere insieme il menù della settimana, un piatto a testa, e cucinarlo a turno — `menu-della-settimana-in-due`
-- [ ] Una passeggiata al buio dopo cena, d'inverno, con la torcia e senza telefono — `passeggiata-al-buio`
+- [x] 2026-12-23 — Una passeggiata al buio dopo cena, d'inverno, con la torcia e senza telefono — `passeggiata-al-buio`
 - [ ] La mappa dei vostri posti: segnare su una cartina della città i luoghi di vent'anni insieme — `la-mappa-dei-nostri-posti`
 - [ ] Un'ora di silenzio insieme sul divano, ciascuno con il proprio libro, senza dire una parola — `un-ora-di-silenzio-insieme`
 - [ ] Il film del vostro primo anno, rivisto insieme, con i commenti di adesso — `il-film-del-primo-anno`
@@ -222,6 +222,6 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si co
 - [x] 2026-12-20 — Classico: "She Walks in Beauty", George Gordon Byron (1814, pubblico dominio, traduzione nostra) — `parole/she-walks-in-beauty-byron`
 - [x] 2026-12-21 — Originale: testo nuovo sul nome dell'altro detto da una stanza all'altra (chiamarsi per casa, senza motivo) — uscito "Il tuo nome", `parole/il-tuo-nome`
 - [x] 2026-12-22 — Classico: Sonetto 29, William Shakespeare ("When, in disgrace with fortune and men's eyes", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-29-shakespeare`
-- [ ] Originale: testo nuovo sull'ombrello condiviso (una spalla bagnata a testa, il passo che si accorda) — `parole/sotto-un-ombrello`
+- [x] 2026-12-23 — Originale: testo nuovo sull'ombrello condiviso (una spalla bagnata a testa, il passo che si accorda) — uscito "Sotto un ombrello", `parole/sotto-un-ombrello`
 - [ ] Classico: "Amor, ch'a nullo amato amar perdona", Dante Alighieri (Inferno V, vv. 100–108, 1314 ca., pubblico dominio, commento nostro) — `parole/dante-inferno-v`
 - [ ] Originale: testo nuovo sulla sala d'attesa (aspettare insieme un referto, le mani, le riviste vecchie) — `parole/sala-d-attesa`

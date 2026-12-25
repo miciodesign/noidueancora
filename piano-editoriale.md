@@ -102,7 +102,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 - [x] 2026-12-22 — Cosa indossare a letto dopo vent'anni: pigiami, pelle e quello che spegne il desiderio senza che ce ne accorgiamo — `cosa-indossare-a-letto` (Giochi di coppia, con riquadro affiliati)
 - [x] 2026-12-23 — Parlare di soldi in coppia dopo vent'anni, senza che finisca in lite — `parlare-di-soldi` (Parlarne)
 - [x] 2026-12-24 — Un weekend in montagna in due senza sciare: baite, ciaspole e silenzio — `montagna-in-due-senza-sciare` (Fughe a due)
-- [ ] Il piacere di lei dopo i 45: cosa cambia e come parlarne in due — `piacere-femminile-dopo-i-45` (Il corpo)
+- [x] 2026-12-25 — Il piacere di lei dopo i 45: cosa cambia e come parlarne in due — `piacere-femminile-dopo-i-45` (Il corpo)
 - [ ] Quando l'altro si lascia andare: come dirlo senza ferire — `quando-l-altro-si-lascia-andare` (Parlarne)
 - [ ] Le domeniche d'inverno in due: come non farle diventare un pomeriggio di divano e telefono — `domenica-d-inverno-in-due` (Vita a due)
 
@@ -175,7 +175,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
 - [x] 2026-12-22 — Scrivere insieme il menù della settimana, un piatto a testa, e cucinarlo a turno — `menu-della-settimana-in-due`
 - [x] 2026-12-23 — Una passeggiata al buio dopo cena, d'inverno, con la torcia e senza telefono — `passeggiata-al-buio`
 - [x] 2026-12-24 — La mappa dei vostri posti: segnare su una cartina della città i luoghi di vent'anni insieme — `la-mappa-dei-nostri-posti`
-- [ ] Un'ora di silenzio insieme sul divano, ciascuno con il proprio libro, senza dire una parola — `un-ora-di-silenzio-insieme`
+- [x] 2026-12-25 — Un'ora di silenzio insieme sul divano, ciascuno con il proprio libro, senza dire una parola — `un-ora-di-silenzio-insieme`
 - [ ] Il film del vostro primo anno, rivisto insieme, con i commenti di adesso — `il-film-del-primo-anno`
 - [ ] Preparare la borsa dell'altro per il giorno dopo, con una cosa in più che non si aspetta — `la-borsa-dell-altro`
 - [ ] Un bagno caldo a turno, mentre l'altro resta seduto accanto a parlare — `bagno-a-turno`
@@ -224,4 +224,17 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si co
 - [x] 2026-12-22 — Classico: Sonetto 29, William Shakespeare ("When, in disgrace with fortune and men's eyes", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-29-shakespeare`
 - [x] 2026-12-23 — Originale: testo nuovo sull'ombrello condiviso (una spalla bagnata a testa, il passo che si accorda) — uscito "Sotto un ombrello", `parole/sotto-un-ombrello`
 - [x] 2026-12-24 — Classico: "Amor, ch'a nullo amato amar perdona", Dante Alighieri (Inferno V, vv. 100–108, 1314 ca., pubblico dominio, commento nostro) — `parole/dante-inferno-v`
-- [ ] Originale: testo nuovo sulla sala d'attesa (aspettare insieme un referto, le mani, le riviste vecchie) — `parole/sala-d-attesa`
+- [x] 2026-12-25 — Originale: testo nuovo sulla sala d'attesa (aspettare insieme un referto, le mani, le riviste vecchie) — `parole/sala-d-attesa`
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-25 a coda esaurita (si continua ad alternare classico e originale):
+
+- [ ] Classico: Sonetto 73, William Shakespeare ("That time of year thou mayst in me behold", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-73-shakespeare`
+- [ ] Originale: testo nuovo sulle chiavi di casa (il mazzo doppio, chi le perde sempre, il rumore nella toppa che si riconosce) — `parole/le-chiavi`
+- [ ] Classico: "Nähe des Geliebten" ("Vicinanza dell'amato"), Johann Wolfgang von Goethe (1795, pubblico dominio, traduzione nostra) — `parole/goethe-naehe-des-geliebten`
+- [ ] Originale: testo nuovo sulla sveglia (chi la spegne, i cinque minuti rubati, la schiena dell'altro nel buio) — `parole/la-sveglia`
+- [ ] Classico: "A Red, Red Rose", Robert Burns (1794, pubblico dominio, traduzione nostra) — `parole/a-red-red-rose-burns`
+- [ ] Originale: testo nuovo sull'ultima sera dell'anno (il brindisi in due in cucina, la mezzanotte dal balcone, i fuochi degli altri) — `parole/l-ultima-sera-dell-anno`
+- [ ] Classico: "A Birthday", Christina Rossetti ("My heart is like a singing bird", 1861, pubblico dominio, traduzione nostra) — `parole/a-birthday-rossetti`
+- [ ] Originale: testo nuovo sul giro della casa prima di dormire (le imposte, il gas, la luce lasciata accesa per l'altro) — `parole/il-giro-della-casa`
+- [ ] Classico: "Du bist wie eine Blume" ("Tu sei come un fiore"), Heinrich Heine (1827, pubblico dominio, traduzione nostra) — `parole/heine-du-bist-wie-eine-blume`
+- [ ] Originale: testo nuovo sulla neve vista dalla finestra la mattina, in due (la città ferma, il caffè in piedi, nessuno che deve uscire) — `parole/la-neve-dalla-finestra`

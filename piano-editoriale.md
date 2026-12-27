@@ -104,7 +104,20 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 - [x] 2026-12-24 — Un weekend in montagna in due senza sciare: baite, ciaspole e silenzio — `montagna-in-due-senza-sciare` (Fughe a due)
 - [x] 2026-12-25 — Il piacere di lei dopo i 45: cosa cambia e come parlarne in due — `piacere-femminile-dopo-i-45` (Il corpo)
 - [x] 2026-12-26 — Quando l'altro si lascia andare: come dirlo senza ferire — `quando-l-altro-si-lascia-andare` (Parlarne)
-- [ ] Le domeniche d'inverno in due: come non farle diventare un pomeriggio di divano e telefono — `domenica-d-inverno-in-due` (Vita a due)
+- [x] 2026-12-27 — Le domeniche d'inverno in due: come non farle diventare un pomeriggio di divano e telefono — `domenica-d-inverno-in-due` (Vita a due)
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-27 a coda esaurita:
+
+- [ ] Gennaio in due: ricominciare l'anno senza propositi, con una sola abitudine nuova fatta insieme — `gennaio-in-due` (Vita a due)
+- [ ] Le cose mai dette: quello che in vent'anni non vi siete detti e come tirarlo fuori senza fare danni — `le-cose-mai-dette` (Parlarne)
+- [ ] Ravenna in due d'inverno: mosaici, nebbia e una città a misura di bicicletta — `ravenna-in-due` (Fughe a due)
+- [ ] La pelle dopo i 45: più secca, più sensibile, meno toccata — come tornare a sentirla in due — `pelle-dopo-i-45` (Il corpo, con riquadro affiliati)
+- [ ] Giochi di domande per la coppia: carte, libri e app che fanno parlare davvero, e quelli da evitare — `giochi-di-domande-per-la-coppia` (Giochi di coppia, con riquadro affiliati)
+- [ ] Il desiderio al mattino: perché dopo i 50 è spesso il momento migliore e come fargli spazio — `desiderio-al-mattino` (Desiderio)
+- [ ] Lavorare da casa in due: condividere la casa tutto il giorno senza diventare colleghi — `smart-working-in-due` (Vita a due)
+- [ ] Firenze in due a gennaio: musei senza fila, colline e una città restituita a chi ci vive — `firenze-in-due` (Fughe a due)
+- [ ] Il controllo di salute in due dopo i 50: andare dal medico insieme e le domande da fare — `check-up-di-coppia` (Il corpo)
+- [ ] "Sono stanco": quando la stanchezza è vera e come non lasciarla diventare l'ultima parola sul desiderio — `stanchezza-e-desiderio` (Desiderio)
 
 Quando la coda è finita, la redazione propone dieci titoli nuovi nello stesso spirito e li aggiunge qui prima di scriverli.
 
@@ -177,7 +190,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
 - [x] 2026-12-24 — La mappa dei vostri posti: segnare su una cartina della città i luoghi di vent'anni insieme — `la-mappa-dei-nostri-posti`
 - [x] 2026-12-25 — Un'ora di silenzio insieme sul divano, ciascuno con il proprio libro, senza dire una parola — `un-ora-di-silenzio-insieme`
 - [x] 2026-12-26 — Il film del vostro primo anno, rivisto insieme, con i commenti di adesso — `il-film-del-primo-anno`
-- [ ] Preparare la borsa dell'altro per il giorno dopo, con una cosa in più che non si aspetta — `la-borsa-dell-altro`
+- [x] 2026-12-27 — Preparare la borsa dell'altro per il giorno dopo, con una cosa in più che non si aspetta — `la-borsa-dell-altro`
 - [ ] Un bagno caldo a turno, mentre l'altro resta seduto accanto a parlare — `bagno-a-turno`
 - [ ] Il giro delle luci di Natale del quartiere a piedi, l'ultima sera prima di toglierle — `giro-delle-luci`
 
@@ -229,7 +242,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-15 a coda esaurita (si co
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-25 a coda esaurita (si continua ad alternare classico e originale):
 
 - [x] 2026-12-26 — Classico: Sonetto 73, William Shakespeare ("That time of year thou mayst in me behold", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-73-shakespeare`
-- [ ] Originale: testo nuovo sulle chiavi di casa (il mazzo doppio, chi le perde sempre, il rumore nella toppa che si riconosce) — `parole/le-chiavi`
+- [x] 2026-12-27 — Originale: testo nuovo sulle chiavi di casa (il mazzo doppio, chi le perde sempre, il rumore nella toppa che si riconosce) — uscito "Le chiavi", `parole/le-chiavi`
 - [ ] Classico: "Nähe des Geliebten" ("Vicinanza dell'amato"), Johann Wolfgang von Goethe (1795, pubblico dominio, traduzione nostra) — `parole/goethe-naehe-des-geliebten`
 - [ ] Originale: testo nuovo sulla sveglia (chi la spegne, i cinque minuti rubati, la schiena dell'altro nel buio) — `parole/la-sveglia`
 - [ ] Classico: "A Red, Red Rose", Robert Burns (1794, pubblico dominio, traduzione nostra) — `parole/a-red-red-rose-burns`

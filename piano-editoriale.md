@@ -108,7 +108,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-27 a coda esaurita:
 
-- [ ] Gennaio in due: ricominciare l'anno senza propositi, con una sola abitudine nuova fatta insieme — `gennaio-in-due` (Vita a due)
+- [x] 2026-12-28 — Gennaio in due: ricominciare l'anno senza propositi, con una sola abitudine nuova fatta insieme — `gennaio-in-due` (Vita a due)
 - [ ] Le cose mai dette: quello che in vent'anni non vi siete detti e come tirarlo fuori senza fare danni — `le-cose-mai-dette` (Parlarne)
 - [ ] Ravenna in due d'inverno: mosaici, nebbia e una città a misura di bicicletta — `ravenna-in-due` (Fughe a due)
 - [ ] La pelle dopo i 45: più secca, più sensibile, meno toccata — come tornare a sentirla in due — `pelle-dopo-i-45` (Il corpo, con riquadro affiliati)
@@ -191,7 +191,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
 - [x] 2026-12-25 — Un'ora di silenzio insieme sul divano, ciascuno con il proprio libro, senza dire una parola — `un-ora-di-silenzio-insieme`
 - [x] 2026-12-26 — Il film del vostro primo anno, rivisto insieme, con i commenti di adesso — `il-film-del-primo-anno`
 - [x] 2026-12-27 — Preparare la borsa dell'altro per il giorno dopo, con una cosa in più che non si aspetta — `la-borsa-dell-altro`
-- [ ] Un bagno caldo a turno, mentre l'altro resta seduto accanto a parlare — `bagno-a-turno`
+- [x] 2026-12-28 — Un bagno caldo a turno, mentre l'altro resta seduto accanto a parlare — `bagno-a-turno`
 - [ ] Il giro delle luci di Natale del quartiere a piedi, l'ultima sera prima di toglierle — `giro-delle-luci`
 
 ### Coda Parole (dal 2026-11-19, un testo al giorno; dieci titoli nuovi aggiunti dalla redazione il 2026-11-25 a coda esaurita)
@@ -243,7 +243,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-25 a coda esaurita (si co
 
 - [x] 2026-12-26 — Classico: Sonetto 73, William Shakespeare ("That time of year thou mayst in me behold", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-73-shakespeare`
 - [x] 2026-12-27 — Originale: testo nuovo sulle chiavi di casa (il mazzo doppio, chi le perde sempre, il rumore nella toppa che si riconosce) — uscito "Le chiavi", `parole/le-chiavi`
-- [ ] Classico: "Nähe des Geliebten" ("Vicinanza dell'amato"), Johann Wolfgang von Goethe (1795, pubblico dominio, traduzione nostra) — `parole/goethe-naehe-des-geliebten`
+- [x] 2026-12-28 — Classico: "Nähe des Geliebten" ("Vicinanza dell'amato"), Johann Wolfgang von Goethe (1795, pubblico dominio, traduzione nostra) — `parole/goethe-naehe-des-geliebten`
 - [ ] Originale: testo nuovo sulla sveglia (chi la spegne, i cinque minuti rubati, la schiena dell'altro nel buio) — `parole/la-sveglia`
 - [ ] Classico: "A Red, Red Rose", Robert Burns (1794, pubblico dominio, traduzione nostra) — `parole/a-red-red-rose-burns`
 - [ ] Originale: testo nuovo sull'ultima sera dell'anno (il brindisi in due in cucina, la mezzanotte dal balcone, i fuochi degli altri) — `parole/l-ultima-sera-dell-anno`

@@ -109,7 +109,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-17 a coda esaurita:
 Dieci titoli nuovi aggiunti dalla redazione il 2026-12-27 a coda esaurita:
 
 - [x] 2026-12-28 — Gennaio in due: ricominciare l'anno senza propositi, con una sola abitudine nuova fatta insieme — `gennaio-in-due` (Vita a due)
-- [ ] Le cose mai dette: quello che in vent'anni non vi siete detti e come tirarlo fuori senza fare danni — `le-cose-mai-dette` (Parlarne)
+- [x] 2026-12-29 — Le cose mai dette: quello che in vent'anni non vi siete detti e come tirarlo fuori senza fare danni — `le-cose-mai-dette` (Parlarne)
 - [ ] Ravenna in due d'inverno: mosaici, nebbia e una città a misura di bicicletta — `ravenna-in-due` (Fughe a due)
 - [ ] La pelle dopo i 45: più secca, più sensibile, meno toccata — come tornare a sentirla in due — `pelle-dopo-i-45` (Il corpo, con riquadro affiliati)
 - [ ] Giochi di domande per la coppia: carte, libri e app che fanno parlare davvero, e quelli da evitare — `giochi-di-domande-per-la-coppia` (Giochi di coppia, con riquadro affiliati)
@@ -192,7 +192,20 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-19 a coda esaurita:
 - [x] 2026-12-26 — Il film del vostro primo anno, rivisto insieme, con i commenti di adesso — `il-film-del-primo-anno`
 - [x] 2026-12-27 — Preparare la borsa dell'altro per il giorno dopo, con una cosa in più che non si aspetta — `la-borsa-dell-altro`
 - [x] 2026-12-28 — Un bagno caldo a turno, mentre l'altro resta seduto accanto a parlare — `bagno-a-turno`
-- [ ] Il giro delle luci di Natale del quartiere a piedi, l'ultima sera prima di toglierle — `giro-delle-luci`
+- [x] 2026-12-29 — Il giro delle luci di Natale del quartiere a piedi, l'ultima sera prima di toglierle — `giro-delle-luci`
+
+Dieci titoli nuovi aggiunti dalla redazione il 2026-12-29 a coda esaurita:
+
+- [ ] La colazione della domenica apparecchiata la sera prima, come in albergo — `colazione-come-in-albergo`
+- [ ] Rivedere insieme le foto dell'anno appena finito e sceglierne dodici da stampare, una per mese — `dodici-foto-dell-anno`
+- [ ] Una sera a scambiarsi i compiti di casa: chi cucina sempre apparecchia, chi apparecchia cucina — `scambiarsi-i-compiti`
+- [ ] Il pisolino del pomeriggio in due, con le tende tirate e la sveglia a quaranta minuti — `pisolino-in-due`
+- [ ] La lista dei posti a un'ora da casa dove non siete mai stati, e il primo spuntato entro febbraio — `posti-a-un-ora-da-casa`
+- [ ] Una telefonata di dieci minuti in pausa pranzo, senza niente da dire — `telefonata-in-pausa-pranzo`
+- [ ] Imparare a memoria insieme una poesia breve, un verso a sera — `una-poesia-a-memoria`
+- [ ] La tisana dopo cena al tavolo di cucina, televisione spenta, finché la tazza non è vuota — `la-tisana-dopo-cena`
+- [ ] Svuotare insieme il cassetto dei biglietti: scontrini di viaggi, programmi di teatro, biglietti del treno — `il-cassetto-dei-biglietti`
+- [ ] Un pomeriggio in profumeria per scegliere il profumo dell'altro, senza comprarlo subito — `il-profumo-dell-altro`
 
 ### Coda Parole (dal 2026-11-19, un testo al giorno; dieci titoli nuovi aggiunti dalla redazione il 2026-11-25 a coda esaurita)
 
@@ -244,7 +257,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-25 a coda esaurita (si co
 - [x] 2026-12-26 — Classico: Sonetto 73, William Shakespeare ("That time of year thou mayst in me behold", 1609, pubblico dominio, traduzione nostra) — `parole/sonetto-73-shakespeare`
 - [x] 2026-12-27 — Originale: testo nuovo sulle chiavi di casa (il mazzo doppio, chi le perde sempre, il rumore nella toppa che si riconosce) — uscito "Le chiavi", `parole/le-chiavi`
 - [x] 2026-12-28 — Classico: "Nähe des Geliebten" ("Vicinanza dell'amato"), Johann Wolfgang von Goethe (1795, pubblico dominio, traduzione nostra) — `parole/goethe-naehe-des-geliebten`
-- [ ] Originale: testo nuovo sulla sveglia (chi la spegne, i cinque minuti rubati, la schiena dell'altro nel buio) — `parole/la-sveglia`
+- [x] 2026-12-29 — Originale: testo nuovo sulla sveglia (chi la spegne, i cinque minuti rubati, la schiena dell'altro nel buio) — uscito "La sveglia", `parole/la-sveglia`
 - [ ] Classico: "A Red, Red Rose", Robert Burns (1794, pubblico dominio, traduzione nostra) — `parole/a-red-red-rose-burns`
 - [ ] Originale: testo nuovo sull'ultima sera dell'anno (il brindisi in due in cucina, la mezzanotte dal balcone, i fuochi degli altri) — `parole/l-ultima-sera-dell-anno`
 - [ ] Classico: "A Birthday", Christina Rossetti ("My heart is like a singing bird", 1861, pubblico dominio, traduzione nostra) — `parole/a-birthday-rossetti`

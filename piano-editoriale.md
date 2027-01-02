@@ -113,7 +113,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-27 a coda esaurita:
 - [x] 2026-12-30 — Ravenna in due d'inverno: mosaici, nebbia e una città a misura di bicicletta — `ravenna-in-due` (Fughe a due)
 - [x] 2026-12-31 — La pelle dopo i 45: più secca, più sensibile, meno toccata — come tornare a sentirla in due — `pelle-dopo-i-45` (Il corpo, con riquadro affiliati)
 - [x] 2027-01-01 — Giochi di domande per la coppia: carte, libri e app che fanno parlare davvero, e quelli da evitare — `giochi-di-domande-per-la-coppia` (Giochi di coppia, con riquadro affiliati)
-- [ ] Il desiderio al mattino: perché dopo i 50 è spesso il momento migliore e come fargli spazio — `desiderio-al-mattino` (Desiderio)
+- [x] 2027-01-02 — Il desiderio al mattino: perché dopo i 50 è spesso il momento migliore e come fargli spazio — `desiderio-al-mattino` (Desiderio)
 - [ ] Lavorare da casa in due: condividere la casa tutto il giorno senza diventare colleghi — `smart-working-in-due` (Vita a due)
 - [ ] Firenze in due a gennaio: musei senza fila, colline e una città restituita a chi ci vive — `firenze-in-due` (Fughe a due)
 - [ ] Il controllo di salute in due dopo i 50: andare dal medico insieme e le domande da fare — `check-up-di-coppia` (Il corpo)
@@ -199,7 +199,7 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-29 a coda esaurita:
 - [x] 2026-12-30 — La colazione della domenica apparecchiata la sera prima, come in albergo — `colazione-come-in-albergo`
 - [x] 2026-12-31 — Rivedere insieme le foto dell'anno appena finito e sceglierne dodici da stampare, una per mese — `dodici-foto-dell-anno`
 - [x] 2027-01-01 — Una sera a scambiarsi i compiti di casa: chi cucina sempre apparecchia, chi apparecchia cucina — `scambiarsi-i-compiti`
-- [ ] Il pisolino del pomeriggio in due, con le tende tirate e la sveglia a quaranta minuti — `pisolino-in-due`
+- [x] 2027-01-02 — Il pisolino del pomeriggio in due, con le tende tirate e la sveglia a quaranta minuti — `pisolino-in-due`
 - [ ] La lista dei posti a un'ora da casa dove non siete mai stati, e il primo spuntato entro febbraio — `posti-a-un-ora-da-casa`
 - [ ] Una telefonata di dieci minuti in pausa pranzo, senza niente da dire — `telefonata-in-pausa-pranzo`
 - [ ] Imparare a memoria insieme una poesia breve, un verso a sera — `una-poesia-a-memoria`
@@ -261,6 +261,6 @@ Dieci titoli nuovi aggiunti dalla redazione il 2026-12-25 a coda esaurita (si co
 - [x] 2026-12-30 — Classico: "A Red, Red Rose", Robert Burns (1794, pubblico dominio, traduzione nostra) — `parole/a-red-red-rose-burns`
 - [x] 2026-12-31 — Originale: testo nuovo sull'ultima sera dell'anno (il brindisi in due in cucina, la mezzanotte dal balcone, i fuochi degli altri) — uscito "L'ultima sera dell'anno", `parole/l-ultima-sera-dell-anno`
 - [x] 2027-01-01 — Classico: "A Birthday", Christina Rossetti ("My heart is like a singing bird", 1861, pubblico dominio, traduzione nostra) — uscito "Un compleanno", `parole/a-birthday-rossetti`
-- [ ] Originale: testo nuovo sul giro della casa prima di dormire (le imposte, il gas, la luce lasciata accesa per l'altro) — `parole/il-giro-della-casa`
+- [x] 2027-01-02 — Originale: testo nuovo sul giro della casa prima di dormire (le imposte, il gas, la luce lasciata accesa per l'altro) — uscito "Il giro della casa", `parole/il-giro-della-casa`
 - [ ] Classico: "Du bist wie eine Blume" ("Tu sei come un fiore"), Heinrich Heine (1827, pubblico dominio, traduzione nostra) — `parole/heine-du-bist-wie-eine-blume`
 - [ ] Originale: testo nuovo sulla neve vista dalla finestra la mattina, in due (la città ferma, il caffè in piedi, nessuno che deve uscire) — `parole/la-neve-dalla-finestra`
